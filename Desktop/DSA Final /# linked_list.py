@@ -1,5 +1,4 @@
-# linked_list.py
-# Simple singly linked list
+
 
 class Node:
     def __init__(self, data):
